@@ -1,3 +1,33 @@
+# PTIT Group 8 · Java coursework and requirements survey
+
+The Java coursework is a **Swing desktop application for airline reservations**. The default branch also holds a separate Vietnamese questionnaire about matching students for mock interviews. Use the branch links below to open the project you need.
+
+| Branch | Contents |
+| --- | --- |
+| [main](https://github.com/DinhVietChien1108/OOP_JAVA_PTIT_2024-Nhom-8-/tree/main) | NetBeans project at the repository root, with Java source, Ant build and MySQL schema |
+| [codemoi](https://github.com/DinhVietChien1108/OOP_JAVA_PTIT_2024-Nhom-8-/tree/codemoi/AirlineTickets) | Alternate copy under `AirlineTickets/` |
+| [nhom-8](https://github.com/DinhVietChien1108/OOP_JAVA_PTIT_2024-Nhom-8-/tree/nhom-8) | This guide and the original M2 questionnaire |
+
+## Airline reservation workflow
+
+Start with [the Swing screens](https://github.com/DinhVietChien1108/OOP_JAVA_PTIT_2024-Nhom-8-/tree/main/src/airlinereservation). `Login` opens the main window after authentication. The customer forms register and search passengers. The flight and ticket forms connect a passenger to a flight, while `ticketreport` lists saved tickets.
+
+### Local setup
+
+1. Check out the branch with the runnable project using `git switch main` after a standard clone. Open the root folder as a NetBeans Ant project.
+2. Select a JDK compatible with the project's Java 19 target. Check that the MySQL JDBC driver is on the project classpath.
+3. Review [adb.sql](https://github.com/DinhVietChien1108/OOP_JAVA_PTIT_2024-Nhom-8-/blob/main/adb.sql) before importing. **It drops and recreates the database.** Use a disposable MySQL instance with no existing data.
+4. Update the JDBC settings in the Swing forms for your own local instance of `airlinedatabase`. Keep connection credentials out of commits.
+5. Run `airlinereservation.Login`. To check the workflow, create a test customer and flight, issue a ticket and look up the same ticket in the report.
+
+## M2 · Matching and scheduling
+
+The questionnaire below explores how students choose a mock interview partner and arrange a time to practice. The original Vietnamese wording and response options are preserved for reuse.
+
+<details>
+<summary>Bộ câu hỏi khảo sát gốc bằng tiếng Việt</summary>
+
+```text
 BỘ CÂU HỎI KHẢO SÁT - MODULE M2 (Matching & Scheduling)
 Mục đích
 Khảo sát nhu cầu, thói quen và mong muốn của sinh viên IT về việc ghép cặp luyện mock interview và đặt lịch hẹn.
@@ -136,3 +166,6 @@ Câu 20: Ý kiến đóng góp khác? (Câu mở)
 
 HẾT BỘ CÂU HỎI
 Cảm ơn bạn đã tham gia khảo sát!
+```
+
+</details>
